@@ -1,0 +1,101 @@
+export const GAME_CONFIG = {
+  // Canvas
+  CANVAS_WIDTH: 800,
+  CANVAS_HEIGHT: 600,
+
+  // Player
+  PLAYER_SPEED: 200,
+  PLAYER_START_DAMAGE: 10,
+  PLAYER_START_FIRE_RATE: 2,
+  PLAYER_RADIUS: 8,
+  PLAYER_GOLD_COLLECT_RADIUS: 60,
+
+  // Projectile
+  PROJECTILE_SPEED: 400,
+  PROJECTILE_RADIUS: 3,
+  PROJECTILE_LIFETIME: 5,
+
+  // Enemies
+  FAST_ENEMY_SPEED: 120,
+  FAST_ENEMY_HEALTH: 15,
+  FAST_ENEMY_DAMAGE: 5,
+  FAST_ENEMY_RADIUS: 6,
+  FAST_ENEMY_GOLD_VALUE: 10,
+
+  SLOW_ENEMY_SPEED: 60,
+  SLOW_ENEMY_HEALTH: 40,
+  SLOW_ENEMY_DAMAGE: 15,
+  SLOW_ENEMY_RADIUS: 8,
+  SLOW_ENEMY_GOLD_VALUE: 25,
+
+  // Towers
+  TOWER_BASE_RANGE: 150,
+  TOWER_RANGE_PER_LEVEL: 30,
+  TOWER_BASE_FIRE_RATE: 2,
+  TOWER_BUILD_COST: 50,
+  TOWER_UPGRADE_BASE_COST: 100,
+  TOWER_MAX_LEVEL: 3,
+  TOWER_RADIUS: 12,
+  TOWER_SPOT_RADIUS: 12,
+
+  // Core
+  CORE_MAX_HEALTH: 100,
+  CORE_REPAIR_COST: 20,
+  CORE_REPAIR_AMOUNT: 10,
+  CORE_RADIUS: 20,
+  CORE_X: 400,
+  CORE_Y: 300,
+
+  // Gold Pickup
+  GOLD_PICKUP_RADIUS: 5,
+  GOLD_FLOAT_SPEED: 30,
+  GOLD_FLOAT_DURATION: 2,
+  GOLD_MOVE_TO_PLAYER_RADIUS: 60,
+  GOLD_MOVE_SPEED: 200,
+
+  // Upgrades
+  DAMAGE_UPGRADE_COST: 75,
+  DAMAGE_UPGRADE_AMOUNT: 5,
+  FIRE_RATE_UPGRADE_COST: 60,
+  FIRE_RATE_UPGRADE_AMOUNT: 1,
+
+  // Forge & Upgrades
+  FORGE_X: 400,
+  FORGE_Y: 100,
+  FORGE_RADIUS: 12,
+
+  // Difficulty
+  MIN_SPAWN_RATE: 0.5,
+  MAX_SPAWN_RATE: 2.5,
+  WIN_TIME: 600, // 10 minutes in seconds
+
+  // Spawn Locations (corners)
+  SPAWN_LOCATIONS: [
+    { x: 50, y: 50 },
+    { x: 750, y: 50 },
+    { x: 50, y: 550 },
+    { x: 750, y: 550 },
+  ],
+
+  // Tower Spot Locations (4 spots around center)
+  TOWER_SPOTS: [
+    { x: 200, y: 150, id: 0 },
+    { x: 600, y: 150, id: 1 },
+    { x: 200, y: 450, id: 2 },
+    { x: 600, y: 450, id: 3 },
+  ],
+
+  // Colors
+  COLORS: {
+    PLAYER: '#00ffff',
+    FAST_ENEMY: '#ff3333',
+    SLOW_ENEMY: '#ff9933',
+    PROJECTILE: '#ffff00',
+    GOLD: '#ffaa00',
+    CORE: '#00ff00',
+    TOWER: '#4488ff',
+    TOWER_SPOT: '#334466',
+    BACKGROUND: '#0a0e27',
+    TEXT: '#00ffff',
+  },
+};
